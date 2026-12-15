@@ -2,7 +2,8 @@
 
 프론트엔드 프레임워크 활용 · 자유 주제 개인 프로젝트 (이상원 · 22071045)
 
-- 배포 주소: https://(배포 후 입력).vercel.app
+- 배포 주소: https://deoldal.vercel.app
+- GitHub: https://github.com/sangwon32291/deoldal
 - 기술: Next.js 16 (App Router, Cache Components) · React 19 · JavaScript · CSS
 
 ## 주요 기능
